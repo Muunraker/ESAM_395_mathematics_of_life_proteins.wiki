@@ -1,4 +1,4 @@
-# Welcome to the course wiki for APPM 395 - Mathematics of Life
+Welcome to the course wiki for APPM 395 - Mathematics of Life
 
 
 ## Course Overview
