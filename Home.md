@@ -9,3 +9,6 @@ Please see the sidebar for topic pages.
 
 Add your own pages to the wiki - or add to existing pages!
 
+[Figure source: Thomas Splettstoesser via the Wikipedia article on [Protein Folding](https://en.wikipedia.org/wiki/Protein_folding)] 
+
+
