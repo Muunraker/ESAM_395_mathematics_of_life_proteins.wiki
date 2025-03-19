@@ -2,7 +2,7 @@
 
 
 
-<img src="https://github.com/user-attachments/assets/014b1e64-0e96-4791-9ebd-105d567bad0b" width="500" />
+<img src="https://github.com/user-attachments/assets/014b1e64-0e96-4791-9ebd-105d567bad0b" width="400" />
 
 
 Please see the sidebar for topic pages. 
