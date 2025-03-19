@@ -5,17 +5,16 @@
 
 ## Main Paper: [must this be a primary paper?]
 * [Kendrew et al (1960)](https://www.nusr.nagoya-u.ac.jp/WatanabeLab/Lectures/BioMolStruct_M1/7-B_Kendrew-1960.pdf) - Structure of Myoglobin
-* [Anfisen (1972)](https://pmc.ncbi.nlm.nih.gov/articles/PMC1173893/pdf/biochemj00626-0015.pdf) - The Formation and Stabilization of Protein Structure
+
+### What did this paper do to advance the science? 
+
+### What computational approach did they use? 
+
+### What data did they use, and how did they use it? 
+
+### What biological insights did this paper provide? 
+
 
 ## Supporting papers:
 * [Levinthal (1969)](https://faculty.cc.gatech.edu/~turk/bio_sim/articles/proteins_levinthal_1969.pdf) - How to Fold Graciously
-
-
-## What did this paper do to advance the science? 
-
-## What computational approach did they use? 
-
-## What data did they use, and how did they use it? 
-
-## What biological insights did this paper provide? 
-
+* [Anfisen (1972)](https://pmc.ncbi.nlm.nih.gov/articles/PMC1173893/pdf/biochemj00626-0015.pdf) - The Formation and Stabilization of Protein Structure
