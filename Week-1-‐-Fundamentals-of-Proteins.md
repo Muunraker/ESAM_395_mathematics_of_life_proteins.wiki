@@ -2,6 +2,7 @@
 > * What is crystalline structure?
 > * What does it mean to fold? 
 > * What is the primary structure? 
+> * What is the protein energy landscape? 
 
 ## Main Paper: [must this be a primary paper?]
 * [Kendrew et al (1960)](https://www.nusr.nagoya-u.ac.jp/WatanabeLab/Lectures/BioMolStruct_M1/7-B_Kendrew-1960.pdf) - Structure of Myoglobin
