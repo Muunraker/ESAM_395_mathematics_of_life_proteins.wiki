@@ -7,7 +7,7 @@
 
 Please see the sidebar for topic pages. Add your own pages to the wiki - or add to existing pages!
 
-## Course Goals:
+## Course Goals
 1. To learn how to extract, distill, and critique ideas from scientific literature. 
 2. To understand the complexity of the role of proteins in the body, and a selection of mathematical methods used to analyze them. 
 
