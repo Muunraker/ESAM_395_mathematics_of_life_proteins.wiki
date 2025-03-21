@@ -5,8 +5,8 @@
 > * What is the protein energy landscape? 
 
 ### Main Papers: 
-* [Levinthal (1969)](https://faculty.cc.gatech.edu/~turk/bio_sim/articles/proteins_levinthal_1969.pdf) - How to Fold Graciously
-* [Anfisen (1972)](https://pmc.ncbi.nlm.nih.gov/articles/PMC1173893/pdf/biochemj00626-0015.pdf) - The Formation and Stabilization of Protein Structure
+* [Levinthal (1969)](https://github.com/user-attachments/files/19397020/Levinthal_1969_FoldGraciously.pdf) - How to Fold Graciously
+* [Anfisen (1972)](https://github.com/user-attachments/files/19397022/Anfisen_1972_FormationStabilizationProteins.pdf) - The Formation and Stabilization of Protein Structure
 
 ### Secondary papers:
 * [Kendrew et al (1960)](https://www.nusr.nagoya-u.ac.jp/WatanabeLab/Lectures/BioMolStruct_M1/7-B_Kendrew-1960.pdf) - Structure of Myoglobin
@@ -15,7 +15,7 @@
 ## Questions [TO FILL IN FOR MAIN PAPERS]
 ### What did this paper do to advance the science? 
 
-### What computational approach did they use? 
+### What computational/mathematical approaches did they use? 
 
 ### What data did they use, and how did they use it? 
 
