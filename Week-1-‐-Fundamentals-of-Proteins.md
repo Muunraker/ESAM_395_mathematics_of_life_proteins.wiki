@@ -1,4 +1,3 @@
-# Week 1: Fundamentals of Proteins
 > * What is crystalline structure?
 > * What does it mean to fold? 
 > * What is the primary structure? 
