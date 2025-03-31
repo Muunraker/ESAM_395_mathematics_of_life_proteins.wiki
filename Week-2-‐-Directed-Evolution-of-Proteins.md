@@ -1,7 +1,3 @@
-# Week 2: Protein Evolution
-> * What does it mean for a protein to evolve? 
-> * How did proteins come to have their functions? 
-
 ### Main Papers: 
 * [Arnold (1998)](https://github.com/user-attachments/files/19396995/Arnold_1998_DesignDirectedEvolution.pdf) - Design by Directed Evolution
 
