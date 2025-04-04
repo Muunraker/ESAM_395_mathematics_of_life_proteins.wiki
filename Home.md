@@ -18,8 +18,8 @@ Please see the sidebar for topic pages. Add your own pages to the wiki - or add 
 | | Topic | Papers|
 | ---------| -------- | ------|
 | Week 1 | Introduction to proteins w/ Rama Ranganathan|
-| Week 2 | Models of protein structure| [Levinthal (1969)](https://github.com/courses/230310/files/21663611?wrap=1), [Anfisen (1972)](https://github.com/courses/230310/files/21663613?wrap=1) | 
-| Week 3 | Directed evolution of proteins | [Arnold (1998)](https://github.com/courses/230310/files/21663612?wrap=1) | 
+| Week 2 | Models of protein structure| [Levinthal (1969)](https://github.com/courses/230310/files/21663611), [Anfisen (1972)](https://github.com/courses/230310/files/21663613) | 
+| Week 3 | Directed evolution of proteins | [Arnold (1998)](https://github.com/courses/230310/files/21663612) | 
 | Week 4 | Simulating protein dynamics (molecular dynamics) | ??? |
 | Week 5 | Designing proteins (with physics) | [Baker (2003)](https://github.com/courses/230310/files/21663631?wrap=1) | 
 | Week 6 | Statistical  analysis of proteins | [Ranganathan (1999)](https://github.com/courses/230310/files/21663614?wrap=1) | 
