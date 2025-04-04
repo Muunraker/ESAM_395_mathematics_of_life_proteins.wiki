@@ -32,5 +32,6 @@ Ideal backgrounds include:
 
 ## Course Instructors:
 * Prof. Madhav Mani (Lead Instructor)
+* Maximilian Mattessich (Instructor)
 * Guest Lecturers & Contributors (Invited experts from relevant fields)
 * Prof. Rama Ranganathan (Advisory role in course development)
