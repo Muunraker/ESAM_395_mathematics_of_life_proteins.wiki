@@ -18,7 +18,7 @@ Please see the sidebar for topic pages. Add your own pages to the wiki - or add 
 | | Topic | Papers|
 | ---------| -------- | ------|
 | Week 1 | Introduction to proteins w/ Rama Ranganathan|
-| Week 2 | Models of protein structure| [Levinthal (1969)](https://github.com/courses/230310/files/21663611), [Anfisen (1972)](https://github.com/courses/230310/files/21663613) | 
+| Week 2 | Models of protein structure| [Levinthal - How to Fold Graciously (1969)](https://github.com/user-attachments/files/19397020/Levinthal_1969_FoldGraciously.pdf) <br> [Anfisen - The Formation and Stabilization of Protein Structure (1972)](https://github.com/user-attachments/files/19397022/Anfisen_1972_FormationStabilizationProteins.pdf) | 
 | Week 3 | Directed evolution of proteins | [Arnold (1998)](https://github.com/courses/230310/files/21663612) | 
 | Week 4 | Simulating protein dynamics (molecular dynamics) | ??? |
 | Week 5 | Designing proteins (with physics) | [Baker (2003)](https://github.com/courses/230310/files/21663631?wrap=1) | 
