@@ -18,15 +18,15 @@ Please see the sidebar for topic pages. Add your own pages to the wiki - or add 
 | | Topic | Papers|
 | ---------| -------- | ------|
 | Week 1 | Introduction to proteins w/ Rama Ranganathan|
-| Week 2 | Models of protein structure| [Levinthal - How to Fold Graciously (1969)](https://github.com/user-attachments/files/19397020/Levinthal_1969_FoldGraciously.pdf) <br> [Anfisen - The Formation and Stabilization of Protein Structure (1972)](https://github.com/user-attachments/files/19397022/Anfisen_1972_FormationStabilizationProteins.pdf) | 
-| Week 3 | Directed evolution of proteins | [Arnold (1998)](https://github.com/courses/230310/files/21663612) | 
+| Week 2 | Models of protein structure| [Levinthal (1969) - _How to Fold Graciously_ ](https://github.com/user-attachments/files/19397020/Levinthal_1969_FoldGraciously.pdf) <br> [Anfisen (1972) - _The Formation and Stabilization of Protein Structure_](https://github.com/user-attachments/files/19397022/Anfisen_1972_FormationStabilizationProteins.pdf) | 
+| Week 3 | Directed evolution of proteins | [Arnold (1998) - _Design by Directed Evolution_](https://github.com/user-attachments/files/19396995/Arnold_1998_DesignDirectedEvolution.pdf) | 
 | Week 4 | Simulating protein dynamics (molecular dynamics) | ??? |
-| Week 5 | Designing proteins (with physics) | [Baker (2003)](https://github.com/courses/230310/files/21663631?wrap=1) | 
-| Week 6 | Statistical  analysis of proteins | [Ranganathan (1999)](https://github.com/courses/230310/files/21663614?wrap=1) | 
-| Week 7 | Direct couplings analysis | [Marks (2011)](https://github.com/courses/230310/files/21663603?wrap=1) | 
-| Week 8 | Protein structure prediction (deep learning) | [Jumper (2020)](https://github.com/courses/230310/files/21663602?wrap=1) | 
-| Week 9 | Designing proteins (with neural networks) | [Baker (2025)](https://github.com/courses/230310/files/21663632?wrap=1) | 
-| Week 10 | Protein transformer models | [Fergus (2021)](https://github.com/courses/230310/files/21663604?wrap=1) |
+| Week 5 | Designing proteins (with physics) | [Baker (2003) - _Design of a Novel Globular Protein Fold with Atomic-Level Accuracy_](https://github.com/user-attachments/files/19542177/Baker_2003_DesignNovelGlobularProtein.pdf) | 
+| Week 6 | Statistical  analysis of proteins | [Ranganathan (1999) - _Evolutionarily Conserved Pathways of Energetic Connectivity in Protein Families_](https://github.com/user-attachments/files/19542211/Ranganathan_etal_1999-statistical-couplings-analysis.pdf) | 
+| Week 7 | Direct couplings analysis | [Marks (2011) - _Protein 3D Structure Computed from Evolutionary Sequence Variation_ ](https://github.com/user-attachments/files/19542232/Marks_etal_2011-3d-structure-from-evolutionary-seq-variation.pdf) | 
+| Week 8 | Protein structure prediction (deep learning) | [Jumper (2020) - _Highly accurate protein structure prediction with AlphaFold_](https://github.com/user-attachments/files/19542253/Jumper_2020_AlphaFold2.pdf) | 
+| Week 9 | Designing proteins (with neural networks) | [Baker (2025) - _Computational design of sequence-specific DNA-binding proteins_](https://github.com/user-attachments/files/19542263/Baker_etal_2025_CompDesignRecombinase.pdf) | 
+| Week 10 | Protein transformer models | [Fergus (2021) - _Biological structure and function emerge from scaling unsupervised learning to 250 million protein sequences_ ](https://github.com/user-attachments/files/19542290/Rives_Fergus_etal_2021-biological-structure-and-function-emerge-from-scaling-unsupervised-learning-to-250-million-protein.pdf) |
 
 
 
