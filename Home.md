@@ -25,7 +25,7 @@ Please see the sidebar for topic pages. Add your own pages to the wiki - or add 
 | Week 6 | Statistical  analysis of proteins | [Ranganathan (1999) - _Evolutionarily Conserved Pathways of Energetic Connectivity in Protein Families_](https://github.com/user-attachments/files/19542211/Ranganathan_etal_1999-statistical-couplings-analysis.pdf) | 
 | Week 7 | Direct couplings analysis | [Marks (2011) - _Protein 3D Structure Computed from Evolutionary Sequence Variation_ ](https://github.com/user-attachments/files/19542232/Marks_etal_2011-3d-structure-from-evolutionary-seq-variation.pdf) | 
 | Week 8 | Protein structure prediction (deep learning) | [Jumper (2020) - _Highly accurate protein structure prediction with AlphaFold_](https://github.com/user-attachments/files/19542253/Jumper_2020_AlphaFold2.pdf) | 
-| Week 9 | Designing proteins (with neural networks) | [Baker (2025) - _Computational design of sequence-specific DNA-binding proteins_](https://github.com/user-attachments/files/19542263/Baker_etal_2025_CompDesignRecombinase.pdf) | 
+| Week 9 | Designing proteins (with neural networks) | [Ferguson (2024) - _Deep-learning-based design of synthetic orthologs of SH3 signaling domains_](https://github.com/user-attachments/files/19672512/Ferguson_2024_Deep_Learning_SH3_Orthologs.pdf)| 
 | Week 10 | Protein transformer models | [Fergus (2021) - _Biological structure and function emerge from scaling unsupervised learning to 250 million protein sequences_ ](https://github.com/user-attachments/files/19542290/Rives_Fergus_etal_2021-biological-structure-and-function-emerge-from-scaling-unsupervised-learning-to-250-million-protein.pdf) |
 
 
