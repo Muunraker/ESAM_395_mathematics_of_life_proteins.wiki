@@ -18,7 +18,7 @@ Please see the sidebar for topic pages. Add your own pages to the wiki - or add 
 | | Topic | Papers| Guest Lecture |
 | ---------| -------- | ------| ------|
 | Week 1 | Overview of Proteins|  | Rama Ranganathan|
-| Week 2 | Models of protein structure| [Levinthal (1969) - _How to Fold Graciously_ ](https://github.com/user-attachments/files/19397020/Levinthal_1969_FoldGraciously.pdf) <br> [Anfisen (1972) - _The Formation and Stabilization of Protein Structure_](https://github.com/user-attachments/files/19397022/Anfisen_1972_FormationStabilizationProteins.pdf) | 
+| Week 2 | Models of protein structure| [Levinthal (1969) - _How to Fold Graciously_ ](https://github.com/user-attachments/files/19397020/Levinthal_1969_FoldGraciously.pdf) <br> [Anfinsen (1972) - _The Formation and Stabilization of Protein Structure_](https://github.com/user-attachments/files/19397022/Anfisen_1972_FormationStabilizationProteins.pdf) | 
 | Week 3 | Directed evolution of proteins | [Arnold (1998) - _Design by Directed Evolution_](https://github.com/user-attachments/files/19396995/Arnold_1998_DesignDirectedEvolution.pdf) | 
 | Week 4 | Simulating protein dynamics (molecular dynamics) | [Shaw (2010) - _Atomic-Level Characterization of the Structural Dynamics of Proteins_](https://github.com/user-attachments/files/19670298/Shaw_2010_simulatingProteinFolding.pdf)|
 | Week 5 | Designing proteins (with physics) | [Baker (2003) - _Design of a Novel Globular Protein Fold with Atomic-Level Accuracy_](https://github.com/user-attachments/files/19542177/Baker_2003_DesignNovelGlobularProtein.pdf) | 
