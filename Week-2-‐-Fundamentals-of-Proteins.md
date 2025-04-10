@@ -39,7 +39,7 @@ Interesting Questions:
 ### Anfinsen Figure 10
 (Achilleas Mittaris, Yiyao Du, Reed Gunn, Ke Li)
 
-TEXT GOES HERE
+Figure 10 is included to show how antibodies specific to certain protein fragments can be used to study protein folding and conformation. It demonstrates that an antibody raised against the native structure of a nuclease fragment (residues 99-149) inhibits the enzyme's activity, whereas an antibody raised against the same fragment in a presumably random coil state does not. Regarding the axes: the Y-axis (E260) represents the absorbance of light at 260 nm, which measures nuclease activity (higher absorbance indicates more product formation); and the X-axis represents Time in minutes.
 
 ### Anfinsen "Explanation of Plate 2"
 (Trayi Sharma, Isaac Meite, Aaryan Agrawal) 
