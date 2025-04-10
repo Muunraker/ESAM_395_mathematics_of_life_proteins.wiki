@@ -1,4 +1,4 @@
-Welcome to the course wiki for APPM 395 - Mathematics of Life
+Welcome to the course wiki for ESAM 395 - Data Driven Modeling of Living Systems: Proteins, a Case Study
 
 
 ## Course Overview
@@ -18,7 +18,6 @@ The emphasis will be on practical application: how modeling techniques can be us
 ## How Will It Be Assessed?
 * Course Notes Compilation: Students will collaborate to compile a set of notes that provide background, interpretation, and discussion of the papers.
 * Class Participation: Active engagement in discussions will be expected and assessed.
-* Final Group Project: Each group will present a poster summarizing a current approach to modeling proteins, critically analyzing its strengths, limitations, and potential future directions.
 
 ## Who is This Course For?
 This course is designed for advanced undergraduates and graduate students with an interest in computational modeling. A background in proteins is not required, as they serve primarily as a case study for broader themes in modeling.
