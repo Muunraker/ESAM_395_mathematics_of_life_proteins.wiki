@@ -29,7 +29,7 @@ TEXT GOES HERE
 ### Anfisen Figure 8
 (Paul Ge, Pierce Dillon, Benjamin Coveler)
 
-Description: This is a model of two "bits" of sequence in a protein chain that are consistent with the formation of co-operatively stabilized structures (uh might need help rephrasing this a little). Each of those two bits could flicker in between random formats and its Native format (conformation under native protein structure). When both of them transiently reach their Native format, the protein chain will rapidly cascade into the native structure.
+Description: This is a model of two "bits" of sequence in a protein chain that are consistent with the formation of co-operatively stabilized structures (uh might have a better way of saying this). Each of those two bits could flicker in between random formats and its Native format (conformation under native protein structure). When both of them transiently reach their Native format, the protein chain will rapidly cascade into the native structure.
 
 Interesting Questions:
 
