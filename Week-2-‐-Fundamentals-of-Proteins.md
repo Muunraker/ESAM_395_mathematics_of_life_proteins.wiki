@@ -17,31 +17,31 @@ TEXT GOES HERE
 
 TEXT GOES HERE
 
-### Anfisen Figure 5
+### Anfinsen Figure 5
 (Jillian Tabak, David Krasowska, Jeremy Kim)
  
 TEXT GOES HERE
 
-### Anfisen Figure 6
+### Anfinsen Figure 6
 (Sawyer Madison, Noah Oxfeld, Yixuan Wu)
 
 The second figure has an x-axis of temperature in celsius, and the y-axis is the rate of renaturation, or refolding for the protein that was unfolded. The optimum rate of refolding occurs at 37 degrees, which is also the average human body temperature, and the range of refolding is very narrow. 
 
 It's interesting that the the upper half of the curve also decreases (symmetric to when temperature lowers), rather than increasing as would be intuitive, considering the fact that the jigs would be greater at increasing temperatures, making it faster to reach the point of lowest free energy. Thus, the metastable point might not be the one of lowest free energy, and jigs that are too big will not be able to reach this point, explaining the dropoff rather than continued increasing rate of renaturation in the graphs.
 
-### Anfisen Figure 8
+### Anfinsen Figure 8
 (Paul Ge, Pierce Dillon, Benjamin Coveler)
 
 Description: This is a model of two "bits" of sequence in a protein chain that are consistent with the formation of co-operatively stabilized structures (uh might have a better way of saying this). Each of those two bits could flicker in between random formats and its Native format (conformation under native protein structure). When both of them transiently reach their Native format, the protein chain will rapidly cascade into the native structure.
 
 Interesting Questions:
 
-### Anfisen Figure 10
+### Anfinsen Figure 10
 (Achilleas Mittaris, Yiyao Du, Reed Gunn, Ke Li)
 
 TEXT GOES HERE
 
-### Anfisen "Explanation of Plate 2"
+### Anfinsen "Explanation of Plate 2"
 (Trayi Sharma, Isaac Meite, Aaryan Agrawal) 
 
 TEXT GOES HERE
