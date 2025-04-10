@@ -32,9 +32,9 @@ It's interesting that the the upper half of the curve also decreases (symmetric 
 ### Anfinsen Figure 8
 (Paul Ge, Pierce Dillon, Benjamin Coveler)
 
-Description: This is a model of two "bits" of sequence in a protein chain that are consistent with the formation of co-operatively stabilized structures (uh might have a better way of saying this). Each of those two bits could flicker in between random formats and its Native format (conformation under native protein structure). When both of them transiently reach their Native format, the protein chain will rapidly cascade into the native structure.
+Description: This is a model of two "bits" of sequence in a protein chain that are consistent with the formation of co-operatively stabilized structures (uh might have a better way of saying this). Each of those two bits could flicker in between random formats and its Native format (conformation under native protein structure). When both of them transiently reach their Native format, the protein chain may rapidly cascade if nucleation occurs into the native structure.
 
-Interesting Questions:
+Interesting Questions: We wondered whether the three stages were in equilibrium with each other. After some discussion with the class, we decided that this was most likely not the case, but that the equilibrium arrows just indicated that the reaction was going in both directions. 
 
 ### Anfinsen Figure 10
 (Achilleas Mittaris, Yiyao Du, Reed Gunn, Ke Li)
