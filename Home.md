@@ -1,4 +1,4 @@
-# ESAM 395: Introduction to Data-Driven Modeling: Proteins, a Case Study
+# ESAM 395: Data Driven Modeling of Living Systems: Proteins, a Case Study
 Please see the sidebar for topic pages. Add your own pages to the wiki - or add to existing pages!
 
 <p align="center">
