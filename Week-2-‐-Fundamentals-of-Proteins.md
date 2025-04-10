@@ -1,13 +1,13 @@
 ## Main Papers: 
 * [Levinthal (1969)](https://github.com/user-attachments/files/19397020/Levinthal_1969_FoldGraciously.pdf) - How to Fold Graciously
-* [Anfisen (1972)](https://github.com/user-attachments/files/19397022/Anfisen_1972_FormationStabilizationProteins.pdf) - The Formation and Stabilization of Protein Structure
+* [Anfinsen (1972)](https://github.com/user-attachments/files/19397022/Anfisen_1972_FormationStabilizationProteins.pdf) - The Formation and Stabilization of Protein Structure
 
 ## Paper Overviews 
 (Kabir Dubey, Anthony Bartolomei, Larry Chen)
 ### Levinthal (1969)
 TEXT GOES HERE
 
-### Anfisen (1972)
+### Anfinsen (1972)
 TEXT GOES HERE
 
 ## Figures
