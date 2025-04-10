@@ -14,6 +14,7 @@ TEXT GOES HERE
 ### Levinthal Figure 1
 (Nicole Qian, Jake DeRiseis, Alexander Barb)
 
+
 TEXT GOES HERE
 
 ### Anfisen Figure 5
@@ -24,7 +25,9 @@ TEXT GOES HERE
 ### Anfisen Figure 6
 (Sawyer Madison, Noah Oxfeld, Yixuan Wu)
 
-TEXT GOES HERE
+The second figure has an x-axis of temperature in celsius, and the y-axis is the rate of renaturation, or refolding for the protein that was unfolded. The optimum rate of refolding occurs at 37 degrees, which is also the average human body temperature, and the range of refolding is very narrow. 
+
+It's interesting that the the upper half of the curve also decreases (symmetric to when temperature lowers), rather than increasing as would be intuitive, considering the fact that the jigs would be greater at increasing temperatures, making it faster to reach the point of lowest free energy. Thus, the metastable point might not be the one of lowest free energy, and jigs that are too big will not be able to reach this point, explaining the dropoff rather than continued increasing rate of renaturation in the graphs.
 
 ### Anfisen Figure 8
 (Paul Ge, Pierce Dillon, Benjamin Coveler)
