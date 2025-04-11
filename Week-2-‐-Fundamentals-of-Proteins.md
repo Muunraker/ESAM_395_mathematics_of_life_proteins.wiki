@@ -44,5 +44,5 @@ Figure 10 is included to show how antibodies specific to certain protein fragmen
 ### Anfinsen "Explanation of Plate 2"
 (Trayi Sharma, Isaac Meite, Aaryan Agrawal) 
 
-TEXT GOES HERE
+Description: Plate 2 shows two overlapping X-ray images: one from the original nuclease protein and one from the reassembled version made from two separate pieces. The spots in both images look almost the same, which means the reassembled protein folded into the same shape as the original. This is important because it proves that proteins can fold correctly just from their sequence, even after being cut into parts. It supports the main idea of the paper — that the instructions for protein folding are built into the amino acid sequence itself, along with the environment the protein is in.
 
