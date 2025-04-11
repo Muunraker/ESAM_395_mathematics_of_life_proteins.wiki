@@ -15,6 +15,7 @@ Please see the sidebar for topic pages. Add your own pages to the wiki - or add 
 ***
 
 ## Course Schedule
+[Link to course recordings (please request access)](https://drive.google.com/drive/folders/1q9mO6q2F2HYL5_O1P2Y2fDk0c4qT_e03?usp=sharing)
 | | Topic | Papers| Guest Lecture |
 | ---------| -------- | ------| ------|
 | Week 1 | Overview of Proteins|  | Rama Ranganathan|
