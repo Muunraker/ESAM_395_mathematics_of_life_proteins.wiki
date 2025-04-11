@@ -41,6 +41,8 @@ Interesting Questions: We wondered whether the three stages were in equilibrium 
 
 Figure 10 is included to show how antibodies specific to certain protein fragments can be used to study protein folding and conformation.
 
+The purpose of Figure 10 is to provide direct experimental evidence that a specific region of a protein (residues 99–149) adopts a unique, native conformation that is essential for function. By showing that only antibodies raised against the native structure of this region can bind and inhibit the nuclease, the figure supports Anfinsen’s central claim: protein function depends on the correct three-dimensional folding of specific sequences, and this folded structure is encoded by the amino acid sequence itself. The figure is a visual confirmation that structure matters more than sequence alone — it makes the abstract concept of “sequence determines structure, and structure determines function” tangible and testable through antibody-based inhibition.
+
 ### Anfinsen "Explanation of Plate 2"
 (Trayi Sharma, Isaac Meite, Aaryan Agrawal) 
 
