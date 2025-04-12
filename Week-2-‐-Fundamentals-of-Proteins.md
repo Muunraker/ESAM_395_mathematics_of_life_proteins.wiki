@@ -18,8 +18,6 @@ Regarding protein folding, Anfinsen also points out the conflict between the mas
 
 Figure three modifies the argument presented with the previous figure by demonstrating that the optimal rate of refolding in a slightly mutated system occurs within a lower temperature range than the unutated dimeric enzyme. Despite this, both proteins exhibit the same function within the organism, making two interesting points about protein folding kinetics and thermodynamics. Firstly, slight mutations and perturbations within peptide systems can lead to different folding dynamics --- even for resultant protein structures that serve the same biological purpose. Secondly, the result of different conditions yielding similar protein structures suggests that many proteins may reach a metastable state upon folding. 
 
-TEXT GOES HERE
-
 ### Anfinsen Figure 5
 (Jillian Tabak, David Krasowska, Jeremy Kim)
  
