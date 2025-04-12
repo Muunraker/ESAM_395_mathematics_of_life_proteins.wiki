@@ -40,6 +40,8 @@ Interesting Questions: We wondered whether the three stages were in equilibrium 
 ### Anfinsen Figure 10
 (Achilleas Mittaris, Yiyao Du, Reed Gunn, Ke Li)
 
+The x-axis of Figure 10 represents the time, and the y-axis represents the absorbance at 260 nm, which effectively measures the amount of enzymatic activity occuring. 
+
 Figure 10 shows how enzyme activity of nuclease changes over time in the presence of different antibodies. Only the antibody raised against the native form of fragment 99–149 causes a rapid loss of activity, while the antibody against the random form has no effect(as compared to the no-antibody control case). This demonstrates that the 99–149 region adopts a specific folded structure in the active enzyme that is essential for its function.
 
 The purpose of Figure 10 is to provide direct experimental evidence that a specific region of a protein (residues 99–149) adopts a unique, native conformation that is essential for function. By showing that only antibodies raised against the native structure of this region can bind and inhibit the nuclease, the figure supports Anfinsen’s central claim: protein function depends on the correct three-dimensional folding of specific sequences, and this folded structure is encoded by the amino acid sequence itself. The figure is a visual confirmation that structure matters more than sequence alone — it makes the abstract concept of “sequence determines structure, and structure determines function” tangible and testable through antibody-based inhibition.
