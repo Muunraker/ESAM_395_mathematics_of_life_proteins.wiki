@@ -5,10 +5,11 @@
 ## Paper Overviews 
 (Kabir Dubey, Anthony Bartolomei, Larry Chen)
 ### Levinthal (1969)
-TEXT GOES HERE
+Levinthal introduces the conundrum in explaining how protein's, known to have a definite 3-d structure produced from the folding of the polypeptide chain, manage to perform the process of folding into an energy minimizing structure in a reasonable time frame, despite potentially exploring an incredibly large configuration space if they are allowed to explore all their degrees of freedom fully, which Levinthal proposes can be addressed through 'local interactions' folding 'nucleation site' regions for subsequent folding to follow.
+Levinthal also brings attention certain nuances to the energetics of folding, such as whether a protein's structure is metastable or even unique for that matter, as well as an unintuitive result of protein's rate of renaturation not increasing with temperature within its stable temperature range.
 
 ### Anfinsen (1972)
-TEXT GOES HERE
+Regarding protein folding, Anfinsen also points out the conflict between the massive number possible configurations compared to the relatively fast folding time, suggesting that the physics of the polypeptide chain interacting with its surroundings lead to states on the path toward the folded structure much more probable, such as local folding of a 'native format' that acts as a nucleation site for the rest of the protein to fold. While the 'native format' segments can experience flickering into a 'random format', Anfinsen shows that the functionality comes from the 'native format'.
 
 ## Figures
 ### Levinthal Figure 1
