@@ -15,8 +15,11 @@ Regarding protein folding, Anfinsen also points out the conflict between the mas
 ### Levinthal Figure 1
 (Nicole Qian, Jake DeRiseis, Alexander Barb)
 
+The second figure has an x-axis of temperature in celsius, and the y-axis is the rate of renaturation, or refolding for the protein that was unfolded. The optimum rate of refolding occurs at 37 degrees, which is also the average human body temperature, and the range of refolding is very narrow. 
 
 Figure three modifies the argument presented with the previous figure by demonstrating that the optimal rate of refolding in a slightly mutated system occurs within a lower temperature range than the unutated dimeric enzyme. Despite this, both proteins exhibit the same function within the organism, making two interesting points about protein folding kinetics and thermodynamics. Firstly, slight mutations and perturbations within peptide systems can lead to different folding dynamics --- even for resultant protein structures that serve the same biological purpose. Secondly, the result of different conditions yielding similar protein structures suggests that many proteins may reach a metastable state upon folding. 
+
+It's interesting that the the upper half of the curve also decreases (symmetric to when temperature lowers), rather than increasing as would be intuitive, considering the fact that the jigs would be greater at increasing temperatures, making it faster to reach the point of lowest free energy. Thus, the metastable point might not be the one of lowest free energy, and jigs that are too big will not be able to reach this point, explaining the dropoff rather than continued increasing rate of renaturation in the graphs.
 
 ### Anfinsen Figure 5
 (Jillian Tabak, David Krasowska, Jeremy Kim)
@@ -26,9 +29,7 @@ TEXT GOES HERE
 ### Anfinsen Figure 6
 (Sawyer Madison, Noah Oxfeld, Yixuan Wu)
 
-The second figure has an x-axis of temperature in celsius, and the y-axis is the rate of renaturation, or refolding for the protein that was unfolded. The optimum rate of refolding occurs at 37 degrees, which is also the average human body temperature, and the range of refolding is very narrow. 
-
-It's interesting that the the upper half of the curve also decreases (symmetric to when temperature lowers), rather than increasing as would be intuitive, considering the fact that the jigs would be greater at increasing temperatures, making it faster to reach the point of lowest free energy. Thus, the metastable point might not be the one of lowest free energy, and jigs that are too big will not be able to reach this point, explaining the dropoff rather than continued increasing rate of renaturation in the graphs.
+TEXT GOES HERE
 
 ### Anfinsen Figure 8
 (Paul Ge, Pierce Dillon, Benjamin Coveler)
