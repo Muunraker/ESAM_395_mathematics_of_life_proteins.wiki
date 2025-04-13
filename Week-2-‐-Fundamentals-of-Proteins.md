@@ -24,7 +24,11 @@ It's interesting that the the upper half of the curve also decreases (symmetric 
 ### Anfinsen Figure 5
 (Jillian Tabak, David Krasowska, Jeremy Kim)
  
-TEXT GOES HERE
+This figure describes the rate of both denaturation and renaturation of nuclease by measuring the fluorescence emitted by a single tryptophan residue. The x-axis is the pH level of the environment that the nuclease was in, and the y-axis shows the fluorescence emission. Higher emission indicates that the protein is formed, and low emission indicates that the protein has been denatured. The white dots represent the protein starting fully formed and then being denatured, while the black dots represent the protein starting denatured then renaturing. 
+
+In comparison to the equivalent null hypothesis experiment - where the emission of an isolated tryptophan (without the rest of the protein) was measured - the graph of the whole protein is much more steep. shows that the tryptophan being with the rest of the protein makes it fold in some special fast way.
+
+Also, the white dots and black dots are the same, showing the proteins have a single special configuration at a given ph. 
 
 ### Anfinsen Figure 6
 (Sawyer Madison, Noah Oxfeld, Yixuan Wu)
