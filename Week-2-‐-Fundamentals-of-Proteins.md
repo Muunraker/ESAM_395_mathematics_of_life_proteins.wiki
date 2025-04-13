@@ -29,7 +29,11 @@ TEXT GOES HERE
 ### Anfinsen Figure 6
 (Sawyer Madison, Noah Oxfeld, Yixuan Wu)
 
-TEXT GOES HERE
+This figure describes the renaturation of acidified nuclease that is caused by increasing the pH of the environment around the previously denatured protein. The x-axis is the time during which the reaction occurs. The y-axis is the difference between the total increase in fluorescence throughout the reaction and the increase in fluorescence at a specific time. This difference is also plotted on the logarithmic scale. As the protein folds, it becomes more fluorescent, so this is meant to be a way of measuring how folded the protein is.
+
+We see that the part of the plot from 0 to 150 ms has a steeper slope than the part of the plot from 150 ms and on. This would indicate that the renaturation of the protein undergoes an initial step during which parts of the protein fold more quickly, and then a second step during which the rest of the protein folds more slowly. Anfinsen also explains that, "the first rapid process was temperature-independent (and therefore presumably an entropically driven mechanism) ... "
+
+In class, we also discussed how the figure would look different if the y-axis was not on a logarithmic scale. It would look like two connected exponential decay curves of the form: dy/dt = -ax, where a is some constant. The first curve (which has a steeper slope on the log-scale) would have a larger a value.
 
 ### Anfinsen Figure 8
 (Paul Ge, Pierce Dillon, Benjamin Coveler)
