@@ -5,7 +5,7 @@
 ## Paper Overviews 
 (Kabir Dubey, Anthony Bartolomei, Larry Chen)
 ### Levinthal (1969)
-Levinthal introduces the conundrum in explaining how protein's, known to have a definite 3-d structure produced from the folding of the polypeptide chain, manage to perform the process of folding into an energy minimizing structure in a reasonable time frame, despite potentially exploring an incredibly large configuration space if they are allowed to explore all their degrees of freedom fully, which Levinthal proposes can be addressed through 'local interactions' folding 'nucleation site' regions for subsequent folding to follow.
+Levinthal introduces the conundrum in explaining how proteins, known to have a definite 3-d structure produced from the folding of the polypeptide chain, manage to perform the process of folding into an energy minimizing structure in a reasonable time frame, despite potentially exploring an incredibly large configuration space if they are allowed to explore all their degrees of freedom fully, which Levinthal proposes can be addressed through 'local interactions' folding 'nucleation site' regions for subsequent folding to follow.
 Levinthal also brings attention certain nuances to the energetics of folding, such as whether a protein's structure is metastable or even unique for that matter, as well as an unintuitive result of protein's rate of renaturation not increasing with temperature within its stable temperature range.
 
 ### Anfinsen (1972)
