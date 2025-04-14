@@ -43,9 +43,12 @@ Anfinsen also explains that "the first rapid process was temperature-independent
 ### Anfinsen Figure 8
 (Paul Ge, Pierce Dillon, Benjamin Coveler)
 
-Description: This is a model of two "bits" of sequence in a protein chain that are consistent with the formation of co-operatively stabilized structures (uh might have a better way of saying this). Each of those two bits could flicker in between random formats and its Native format (conformation under native protein structure). When both of them transiently reach their Native format, the protein chain may rapidly cascade if nucleation occurs into the native structure.
+Description: This figure uses a coarse-grained model of two 'bits' of sequence in a protein chain. One bit represents a block of amino acids. We consider this figure in three sections:
+- The bottom-most row shows two 'random'-format bits.
+- The middle row shows two 'native'-format bits. We use 'native' as a shorthand for 'conforming to the final configuration'.
+- The top row models a fully-folded protein, showing that the bits are in the same order while the secondary and tertiary structures change.
 
-Interesting Questions: We wondered whether the three stages were in equilibrium with each other. After some discussion with the class, we decided that this was most likely not the case, but that the equilibrium arrows just indicated that the reaction was going in both directions. 
+As the system evolves through time, the two bits in the random-format string may change state independently of each other. This is indicated by the bidirectional arrows for each bit. Once both bits are in the native format, the string may undergo a rapid cascade into the final folded state if nucleation occurs. The single bidirectional arrow here indicates that the protein folds as a whole. It is thermodynamically impossible (by the principle of detailed balance) that the process may go only towards folding and not in reverse. Still, the magnitude of transition towards folding is significantly larger than the magnitude of the reverse (unfolding) process.
 
 ### Anfinsen Figure 10
 (Achilleas Mittaris, Yiyao Du, Reed Gunn, Ke Li)
