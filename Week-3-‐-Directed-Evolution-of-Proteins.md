@@ -20,3 +20,7 @@
 
 ### Figure 4
 
+### Figure 5
+
+A central dogma for protein folding is that structure determines function. However, the 10 amino acid substitutions to increase the activity of subtilisin E in 60% DMF were all on the surface of the protein, preserving the original structure, even though the function of the protein changed. The diagram underscores why protein folding is so difficult to predict, as our thinking surrounds structure determining function.
+
