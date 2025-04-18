@@ -18,7 +18,7 @@
 
 Figure 3 may be divided into two parts (left and right sides).
 
-On the left side, a single parent protein has a point mutation induced by an error-prone PCR method. The epPCR method involves adjusting the polymerase conditions (e.g., imbalanced dNTP concentrations, low-fidelity polymerase) to induce copying errors in the replication process. Repeated applications of this process creates a field of genes with single, unique point mutations. This is considered "asexual" reproduction.
+On the left side, a single "parent" gene has a point mutation induced by an error-prone PCR method. The epPCR method involves adjusting the polymerase conditions (e.g., imbalanced dNTP concentrations, low-fidelity polymerase) to induce copying errors in the replication process. Repeated applications of this process creates a field of genes with single, unique point mutations. This is considered "asexual" reproduction.
 
 On the right side, we take a "family" of these genes with the single point mutations. The genes are shuffled using a method developed by Maxygen and tweaked in-house by Arnold's lab. The shuffling involves splitting the genes between mutation sites and then reassembling the fragments. This creates a "library" of genes, each with ~3 point mutations, which can then be screened and selected for specific variants. This recombination process may be considered "sexual" reproduction.
 
