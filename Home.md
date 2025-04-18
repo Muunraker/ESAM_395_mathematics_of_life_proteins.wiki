@@ -16,18 +16,18 @@ Please see the sidebar for topic pages. Add your own pages to the wiki - or add 
 
 ## Course Schedule
 [Link to course recordings (please request access)](https://drive.google.com/drive/folders/1q9mO6q2F2HYL5_O1P2Y2fDk0c4qT_e03?usp=sharing)
-| | Topic | Papers| Guest Lecture |
+| Week Starting| Topic | Papers| Guest Lecture |
 | ---------| -------- | ------| ------|
-| Week 1 | Overview of proteins|  | Rama Ranganathan|
-| Week 2 | Mechanisms of protein folding | [Levinthal (1969) - _How to Fold Graciously_ ](https://github.com/user-attachments/files/19397020/Levinthal_1969_FoldGraciously.pdf) <br> [Anfinsen (1972) - _The Formation and Stabilization of Protein Structure_](https://github.com/user-attachments/files/19397022/Anfisen_1972_FormationStabilizationProteins.pdf) | 
-| Week 3 | Directed evolution of proteins | [Arnold (1998) - _Design by Directed Evolution_](https://github.com/user-attachments/files/19396995/Arnold_1998_DesignDirectedEvolution.pdf) | 
-| Week 4 | NO CLASS | NO CLASS | |
-| Week 5 | Simulating protein dynamics (molecular dynamics) | [Shaw (2010) - _Atomic-Level Characterization of the Structural Dynamics of Proteins_](https://github.com/user-attachments/files/19670298/Shaw_2010_simulatingProteinFolding.pdf)| Milo Lin |
-| Week 6 | Designing proteins (with physics) | [Baker (2003) - _Design of a Novel Globular Protein Fold with Atomic-Level Accuracy_](https://github.com/user-attachments/files/19542177/Baker_2003_DesignNovelGlobularProtein.pdf) | 
-| Week 7 | Statistical analysis of proteins | [Ranganathan (1999) - _Evolutionarily Conserved Pathways of Energetic Connectivity in Protein Families_](https://github.com/user-attachments/files/19542211/Ranganathan_etal_1999-statistical-couplings-analysis.pdf) | 
-| Week 8 | Direct couplings analysis | [Marks (2011) - _Protein 3D Structure Computed from Evolutionary Sequence Variation_ ](https://github.com/user-attachments/files/19542232/Marks_etal_2011-3d-structure-from-evolutionary-seq-variation.pdf) | Olivier Rivoire| 
-| Week 9 | Protein structure prediction (deep learning) | [Jumper (2020) - _Highly accurate protein structure prediction with AlphaFold_](https://github.com/user-attachments/files/19542253/Jumper_2020_AlphaFold2.pdf) | 
-| Week 10 | Protein transformer models | [Fergus (2021) - _Biological structure and function emerge from scaling unsupervised learning to 250 million protein sequences_ ](https://github.com/user-attachments/files/19542290/Rives_Fergus_etal_2021-biological-structure-and-function-emerge-from-scaling-unsupervised-learning-to-250-million-protein.pdf) |
+| 03/31| Overview of proteins|  | Rama Ranganathan|
+| 04/07 | Mechanisms of protein folding | [Levinthal (1969) - _How to Fold Graciously_ ](https://github.com/user-attachments/files/19397020/Levinthal_1969_FoldGraciously.pdf) <br> [Anfinsen (1972) - _The Formation and Stabilization of Protein Structure_](https://github.com/user-attachments/files/19397022/Anfisen_1972_FormationStabilizationProteins.pdf) | 
+| 04/14 | Directed evolution of proteins | [Arnold (1998) - _Design by Directed Evolution_](https://github.com/user-attachments/files/19396995/Arnold_1998_DesignDirectedEvolution.pdf) | 
+| 04/21 | NO CLASS | NO CLASS | |
+| 04/28 | Simulating protein dynamics (molecular dynamics) | [Shaw (2010) - _Atomic-Level Characterization of the Structural Dynamics of Proteins_](https://github.com/user-attachments/files/19670298/Shaw_2010_simulatingProteinFolding.pdf)|
+| 05/05| Designing proteins (with physics) | [Baker (2003) - _Design of a Novel Globular Protein Fold with Atomic-Level Accuracy_](https://github.com/user-attachments/files/19542177/Baker_2003_DesignNovelGlobularProtein.pdf) |  Milo Lin |
+| 05/12 | Statistical analysis of proteins | [Ranganathan (1999) - _Evolutionarily Conserved Pathways of Energetic Connectivity in Protein Families_](https://github.com/user-attachments/files/19542211/Ranganathan_etal_1999-statistical-couplings-analysis.pdf) | 
+| 05/19 | Direct couplings analysis | [Marks (2011) - _Protein 3D Structure Computed from Evolutionary Sequence Variation_ ](https://github.com/user-attachments/files/19542232/Marks_etal_2011-3d-structure-from-evolutionary-seq-variation.pdf) | Olivier Rivoire| 
+| 05/26 | Protein structure prediction (deep learning) | [Jumper (2020) - _Highly accurate protein structure prediction with AlphaFold_](https://github.com/user-attachments/files/19542253/Jumper_2020_AlphaFold2.pdf) | 
+| 06/02| Protein transformer models | [Fergus (2021) - _Biological structure and function emerge from scaling unsupervised learning to 250 million protein sequences_ ](https://github.com/user-attachments/files/19542290/Rives_Fergus_etal_2021-biological-structure-and-function-emerge-from-scaling-unsupervised-learning-to-250-million-protein.pdf) |
 
 
 
