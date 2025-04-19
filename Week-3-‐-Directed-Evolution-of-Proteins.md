@@ -2,6 +2,7 @@
 * [Arnold (1998)](https://github.com/user-attachments/files/19396995/Arnold_1998_DesignDirectedEvolution.pdf) - Design by Directed Evolution
 
 ## Paper Overview
+The paper explains how scientists can “train” proteins to do new jobs by copying the way nature evolves them. Instead of redesigning a protein atom by atom, researchers randomly change its DNA, pick the versions that work a little better, and repeat this cycle many times. This step by step process, called directed evolution, can quickly create enzymes that survive harsh solvents, tolerate heat, or speed up industrial reactions, tasks the original natural proteins could not handle. Arnold shows that this evolutionary shortcut often succeeds where rational design falls short, and it also teaches us which mutations really matter for protein performance. 
 
 
 ## Figures
