@@ -24,6 +24,8 @@ On the left side, a single "parent" gene has a point mutation induced by an erro
 
 On the right side, we take a "family" of these genes with the single point mutations. The genes are shuffled using a method developed by Maxygen and tweaked in-house by Arnold's lab. The shuffling involves splitting the genes between mutation sites and then reassembling the fragments. This creates a "library" of genes, each with ~3 point mutations, which can then be screened and selected for specific variants. This recombination process may be considered "sexual" reproduction.
 
+"Sexual" reproduction speeds up the search for beneficial combinations of mutations. If two different beneficial mutations A and B are found in separate sequences, the two sequences can be recombined to produce a sequence that contains both mutations. This provides an advantage over asexual reproduction, where a sequence with mutation A would have to independently acquire mutation B. 
+
 ### Figure 4
 
 ### Figure 5
