@@ -14,6 +14,8 @@ Arnold shows that this evolutionary shortcut succeeds where rational design fall
 
 ### Figure 2
 
+Arnold explains this figure by presenting two different lines of reasoning. The first explanation provided is one based in physical intuition about protein structure and function. She posits that we would expect a more rigid protein to not denature in higher energy environments, but that this rigidity impedes the dynamics needed to be an effective catalyst. The opposite argument can also be made demonstrating a possible trade off in activity and stability based on the physical nature of the protein. Arnold's alternative explanation of the figure is in line with the overall theme of the paper and the main ideas behind effective directed evolution. She explains the trade off using an evolutionary standpoint and states that an enzyme that mutates within a hot environment will develop favorable mutations for thermal stability and not room temperature activity. This means that trade offs like the one shown in the figure are due to pressure from natural selection, and that favorable mutations are more likely to occur to fit the environment they occur within and not an unrelated environment.
+
 
 ### Figure 3
 (Alexander Barb, Jeremy Kim, Benjamin Coveler)
