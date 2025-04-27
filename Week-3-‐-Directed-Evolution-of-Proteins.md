@@ -13,6 +13,11 @@ Arnold shows that this evolutionary shortcut succeeds where rational design fall
 
 
 ### Figure 2
+(Jack DeRiseis, Paul Ge, Noah Oxfeld)
+
+*What's the point of this figure*
+
+We were also asked to describe the following terms: library, stabilizing, and activating. A "library" is created when a parent protein is copied many times, and then one amino acid of each copy is mutated. This results in a library of very similar proteins with small alterations. "Stabilizing" is used to describe mutations that make the protein more stable (points above the circle on the figure), and "activating" describes mutations that make the protein more active (points to the right of the circle on the figure).
 
 Arnold explains this figure by presenting two different lines of reasoning. The first explanation provided is one based in physical intuition about protein structure and function. She posits that we would expect a more rigid protein to not denature in higher energy environments, but that this rigidity impedes the dynamics needed to be an effective catalyst. The opposite argument can also be made demonstrating a possible trade off in activity and stability based on the physical nature of the protein. Arnold's alternative explanation of the figure is in line with the overall theme of the paper and the main ideas behind effective directed evolution. She explains the trade off using an evolutionary standpoint and states that an enzyme that mutates within a hot environment will develop favorable mutations for thermal stability and not room temperature activity. This means that trade offs like the one shown in the figure are due to pressure from natural selection, and that favorable mutations are more likely to occur to fit the environment they occur within and not an unrelated environment.
 
