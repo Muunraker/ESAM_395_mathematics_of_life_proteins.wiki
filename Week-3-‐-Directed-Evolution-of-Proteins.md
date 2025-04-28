@@ -35,6 +35,10 @@ On the right side, we take a "family" of these genes with the single point mutat
 
 ### Figure 4
 
+Analyzing Figure 4 resulted in more hypothesis about the correct meaning rather than concrete answers. The figure itself details two cycles of DNA shuffling and screening that resulted in the addition of beneficial mutations and the deletion of deleterious ones. 
+
+In the Figure legend, there are three terms: synonymous substitutions, translated substitution, and new point mutation. Synonymous substitution refers to a neutral amino acid addition - this meaning an occurence of a point mutation that results in the addition of an amino acid that already resides on the DNA. The difference here is that this case of the amino acid results from a different combination of the base pairs. Translated substitutions are very similar to synonymous substitutions in that they both involve the change of 1 or two nucleotides - here, however, the amino acid changes with the nucleotide change. Finally, a new point mutation just means the strang mutates into having a new amino acid in that area. 
+
 ### Figure 5
 
 A central dogma for protein folding is that structure determines function. However, the 10 amino acid substitutions to increase the activity of subtilisin E in 60% DMF were all on the surface of the protein, preserving the original structure, even though the function of the protein changed. The diagram underscores why protein folding is so difficult to predict, as our thinking surrounds structure determining function.
