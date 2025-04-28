@@ -15,7 +15,7 @@ Arnold shows that this evolutionary shortcut succeeds where rational design fall
 ### Figure 2
 (Jack DeRiseis, Paul Ge, Noah Oxfeld)
 
-*What's the point of this figure*
+In this figure, we start with parent proteins located within the circle and explore the distribution of mutated proteins in terms of their stability and activity. The direction of the pointer indicates the desired improvement we aim to achieve. However, there is a clear trade-off between the stability and activity of the mutated proteins, as shown in the two boxes: mutated proteins with higher stability tend to have lower activity, and vice versa.
 
 We were also asked to describe the following terms: library, stabilizing, and activating. A "library" is created when a parent protein is copied many times, and then one amino acid of each copy is mutated. This results in a library of very similar proteins with small alterations. "Stabilizing" is used to describe mutations that make the protein more stable (points above the circle on the figure), and "activating" describes mutations that make the protein more active (points to the right of the circle on the figure).
 
