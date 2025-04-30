@@ -10,7 +10,9 @@ Arnold shows that this evolutionary shortcut succeeds where rational design fall
 
 
 ### Figure 1
+(Reed Gunn, Kabir Dubey, Anthony Bartolomei)
 
+Both panels plot the progress of four successive rounds of directed evolution (x-axis) against an enzymatic performance metric (y-axis) under different DMF concentrations.
 
 ### Figure 2
 (Jack DeRiseis, Paul Ge, Noah Oxfeld)
