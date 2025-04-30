@@ -8,3 +8,8 @@ This paper discusses D. E. Shaw et al's long-timescale molecular dynamics simula
 This paper seems to back the Anfinsen school of thought, where proteins approach a global minimum potential energy by passing through conformational metastable states. The simulations all approach the same final native state over repeated iteration and over differing initial conditions, suggesting that the proteins are reaching the same "bottom" well.
 
 ## Figures:
+### Table 1
+
+The calculation for the contact approximation is phi = (N_i^TSE - N_i^U)/(N_i^F - N_i^U), where N_i is the fraction of side-chain contacts for residue i. A phi value of ~1 means that the residue is already folded in the TSE, as the phi calculation equals 1 when N_i^TSE = N_i^F. As N_i^TSE becomes more close to the unfolded state, N_i^U, phi becomes ~0.
+
+As the MD and contact approximations for phi are pretty similar, the paper justifies the use of contact approximations in inferring the structural properties of the TSE, as this is much less computationally intensive as compared to the molecular dynamic simulations and measuring reaction speeds to determine the change in the change in energy.
