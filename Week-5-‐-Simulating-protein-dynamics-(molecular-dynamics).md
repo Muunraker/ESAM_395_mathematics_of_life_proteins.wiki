@@ -8,6 +8,8 @@ This paper discusses D. E. Shaw et al's long-timescale molecular dynamics simula
 This paper seems to back the Anfinsen school of thought, where proteins approach a global minimum potential energy by passing through conformational metastable states. The simulations all approach the same final native state over repeated iteration and over differing initial conditions, suggesting that the proteins are reaching the same "bottom" well.
 
 ## Figures:
+### Figure 1
+The x-ray crystallography  structures are overlaid against the resulting molecular dynamics structures, revealing impressive agreement for villin and FiP35 proteins. This evidence supports the viability of using molecular dynamics to arrive at a folded structure for proteins that previous computational attempts at predicting had struggled to do. Although the evidence for these proteins is fairly solid, the authors mention in the body of the paper that the choice of force field may lead to "nonphysical" simulation under certain scenarios, and so this successful attempt may not be universal for all proteins.
 ### Table 1
 
 The calculation for the contact approximation is phi = (N_i^TSE - N_i^U)/(N_i^F - N_i^U), where N_i is the fraction of side-chain contacts for residue i. A phi value of ~1 means that the residue is already folded in the TSE, as the phi calculation equals 1 when N_i^TSE = N_i^F. As N_i^TSE becomes more close to the unfolded state, N_i^U, phi becomes ~0.
