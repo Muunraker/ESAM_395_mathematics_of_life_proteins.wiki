@@ -10,6 +10,9 @@ This paper seems to back the Anfinsen school of thought, where proteins approach
 ## Figures:
 ### Figure 1
 The x-ray crystallography  structures are overlaid against the resulting molecular dynamics structures, revealing impressive agreement for villin and FiP35 proteins. This evidence supports the viability of using molecular dynamics to arrive at a folded structure for proteins that previous computational attempts at predicting had struggled to do. Although the evidence for these proteins is fairly solid, the authors mention in the body of the paper that the choice of force field may lead to "nonphysical" simulation under certain scenarios, and so this successful attempt may not be universal for all proteins.
+
+While comparison to the crystal structure is useful as a reference for the native conformation, it has limitations. X-ray crystallography provides only a static snapshot. Proteins are dynamic molecules that can adopt multiple conformations in solution, so it is also important to examine whether the simulated structure exhibits similar flexibility.
+
 ### Table 1
 
 In table 1, the calculation for the contact approximation is phi = (N_i^TSE - N_i^U)/(N_i^F - N_i^U), where N_i is the fraction of side-chain contacts for residue i. A phi value of ~1 means that the protein contains all of the same interactions and local environments in both the TSE and folded states, as the phi calculation equals 1 when N_i^TSE = N_i^F. As N_i^TSE becomes more close to the unfolded state, N_i^U, phi becomes ~0. This is starkly different from the reaction rate method  (labeled as MD or Molecular Dynamics in the table, which is misleading because all values are obtained from molecular dynamics) as the reaction rate method requires calculating the ratio of energy barriers/changes in a mutated species versus the wild type of the protein of interest.
