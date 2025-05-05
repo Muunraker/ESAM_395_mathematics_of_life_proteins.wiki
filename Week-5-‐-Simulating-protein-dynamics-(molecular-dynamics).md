@@ -11,7 +11,7 @@ This paper seems to back the Anfinsen school of thought, where proteins approach
 ### Figure 1
 The x-ray crystallography  structures are overlaid against the resulting molecular dynamics structures, revealing impressive agreement for villin and FiP35 proteins. This evidence supports the viability of using molecular dynamics to arrive at a folded structure for proteins that previous computational attempts at predicting had struggled to do. Although the evidence for these proteins is fairly solid, the authors mention in the body of the paper that the choice of force field may lead to "nonphysical" simulation under certain scenarios, and so this successful attempt may not be universal for all proteins.
 
-While comparison to the crystal structure is useful as a reference for the native conformation, it has limitations. X-ray crystallography provides only a static snapshot. Proteins are dynamic molecules that can adopt multiple conformations in solution, so it is also important to examine whether the simulated structure exhibits similar flexibility.
+While comparison to the crystal structure is useful as a reference for the native conformation, it has limitations. X-ray crystallography provides only a static snapshot. Proteins are dynamic molecules that can adopt multiple conformations in solution, so it is also important to examine whether the simulated structure exhibits similar flexibility. It is also important to note that arriving at the "correct" simulated structure does not give us any information about the steps taken to arrive at that structure.
 
 ### Table 1
 
