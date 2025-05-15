@@ -22,4 +22,6 @@ As the MD and contact approximations for phi are pretty similar, the paper justi
 ### Figure 2
 Part A in figure 2 shows 2 different trials of observing how close to the native state FiP is over 100 microseconds. Over the 2 trials, there are 8 folding transitions and 7 unfolding transitions observed. The experiments are conducted at melting temperature to make the transitions more frequent. The FiP is in a folded state for 60% of the time.
 
-Part B shows the order in which the tip of hairpin 1, the entirety of hairpin 1, hairpin 2, and the whole protein fold and unfold. When folding, the order is tip of hairpin 1, the rest of hairpin 1, hairpin 2, and the rest of the protein. The protein unfolds in the same order, suggesting that the protein folds and unfolds along the same singular path. 
+Part B shows the order in which the tip of hairpin 1, the entirety of hairpin 1, hairpin 2, and the whole protein fold and unfold. When folding, the order is tip of hairpin 1, the rest of hairpin 1, hairpin 2, and the rest of the protein. The protein unfolds in the same order, suggesting that the protein folds and unfolds along the same singular path.
+
+### Figure 3
