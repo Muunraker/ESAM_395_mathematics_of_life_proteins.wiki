@@ -25,3 +25,12 @@ Part A in figure 2 shows 2 different trials of observing how close to the native
 Part B shows the order in which the tip of hairpin 1, the entirety of hairpin 1, hairpin 2, and the whole protein fold and unfold. When folding, the order is tip of hairpin 1, the rest of hairpin 1, hairpin 2, and the rest of the protein. The protein unfolds in the same order, suggesting that the protein folds and unfolds along the same singular path.
 
 ### Figure 3
+
+### Figure 4
+Part A in figure 4 shows a 1 ms simulation of BPTI. Here the y axis represents Backbone RMSD to the Native protein and the x-axis gives the simulated time in ms. Backbone RMSD to native protein measures the Root Mean Square Deviation of the predicted protein to the Native protein. What this actually measures is this: sqrt((X_predicted - X_native)^2 + (Y_predicted - Y_native)^2 + (Z_predicted - Z_native)^2). We can see that when this value is higher, the protein is in an unfolded state and when the value is lower the protein is in a folded state. Figure 8 shows 5 distinct stable configurations of the protein, each of these may represent a different protein configuration. We don't exactly know which state is the most stable as every measurement is respective to the crystal structure. 
+
+Part B in Figure 4 depicts average dynamical content vs time. Here we can see that side chains have much more movement than the backbone. This may lead us to beleive that most interactions are betweeen side chains, rather than backbone movement. 
+
+Part C in figure 4 shows the crystal structure of BPTI, and highglights aromatics that rotate slowly in purple and those that rotate quickly in orange. There does not seem to be any distinction between the two, and it does not seem to be predictable. 
+
+Part D in figure 4 shows survival probability of water vs time. This is significant because alpha helix structures will shoot out water when final forming their correct shape. Therefore this graph, in a way, shows the amount of time for this nucleation site to form, which then catalyzes the formation of the rest of the protein. 
