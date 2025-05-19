@@ -16,7 +16,7 @@ Part A shows how coupled several positions are with respect to position 76. The 
 
 Part C brings this paper together. $\delta$ $\delta$ Gstat represent the degree of coupling and $\delta$ $\delta$ G mut represents the stickyness of the protein. This plot reveals that Rama's framwork to conduct this analysis statistically aligns with the wet lab framework. THis is significant as the statistical approach is much less expensive and time consuming but yields the same results. 
 
-Part D actually reveals that there can be some co-evolution between proteins and ligands. This bridges this paper beyond internal residue coevolution. 
+Part D is a little bit different than what we have previously seen. Instead of determining how fixing one position may affect other positions on the same protein, this figure examines the effect of one position of a protein on a residue of the protein's ligand. We can see that the $\delta$ $\delta$ Gstat is high for both position 76 with the residue on the ligand that physically binds to (touches) position 76, as well as for position 76 with another position on the ligand that is far away from the binding site. This supports the idea of long-scale communication throughout proteins, and suggests that there may be some co-evolution between proteins and ligands. This bridges this paper beyond internal residue coevolution. 
 
 ### Figure 4
 
