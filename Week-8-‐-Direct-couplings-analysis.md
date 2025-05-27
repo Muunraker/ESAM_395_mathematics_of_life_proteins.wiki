@@ -12,6 +12,11 @@
 ### Figure 3
 
 ### Figure 4
+Fig. 4A details "Top Ranked" predictions and "Best TM-score predictions" with C\$alpha\ rmsd error to the crystal structure as an indicator of accuracy. "Top-ranked" is a measurement in which higher rankings are more geometrically feasible to occur in our everyday world. "Best TM-score predictions" is based upon the percentage of residues of the predicted structure that are within a threshold proximity of the actual crystal structure residues. For both of these rankings, there is important notation to understand. On the sidebar \$alpha\ corresponds to alpha helix containing, \$beta\ corresponds to beta helix containing, and 7tm \$alpha\ corresponds to containing 7 transmembrane helicies. There is also the notation of (#1,#2) where #1 corresponds to the size of the protein domain and #2 corresponds to the number of residues. 
+
+Fig 4B shows the process of choosing a representative protein for a specific type of protein that is being tested in the process outlined in the paper. Three proteins are detailed here: ELAV4_HUMAN (small protein), RASH_HUMAN (medium protein), and TRY2_RAT (large protein). In each case, each dot represents one iteration through the process outlined in the paper (MSA -> Distance constraints -> annealing -> MD). By the end of this process, proteins trying to represent the same protein can have many differences. This is shown by the vast distribution of dots in the graphs. The dot with the lowest gmsd error and highest ranking score is presumably chosen to be the representative protein in Fig 4A. 
+
+One hypothesis for the vast distribution among the dots is that during the annealing process the proteins could have fallen into different energy wells. Another is that these differences are due to the fact that we are testing all of the proteins against just one of the homologous protein types - this could lead to a bias. 
 
 ### Figure 5
 
