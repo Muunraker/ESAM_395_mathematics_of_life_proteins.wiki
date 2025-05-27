@@ -10,3 +10,7 @@ The approach outlined in this paper shows that simple statistical analysis can p
 
 
 ## Figures:
+
+### Figure 4
+The part A figures depicts how two ranking methods compare against the rmsd error of predicted vs. x-ray crystallography recovered data. 
+The top-ranked predictions used their protein geometry-based ranking method, while TM-score is a recent but established method for evaluating the accuracy of the prediction. For the shown proteins, the ranking method shows comparable correlation with rmsd error as the scoring method, but it achieves this with just the predicted structure. Based on this, the ranking method could be used to assess model predicted structures for accuracy. However, the three plots in part B indicate that these scores are based on the best scoring predicted structures. While it generally scores more accurate structures highly, this is not reliably the case. The highest scoring protein in all three cases happened to be quite accurate, but more accurate structures did score lower while less accurate structures also scored higher than those structures. This may be a result of the ranking method having its own 'local minima' that certain structures fall into despite not being most optimal. While still potentially useful for blind model prediction as the overall error-minimizing and score-maximizing trend is present, this evidence indicates that a decent number of structure predictions should be scored to avoid finding a non-minimum error structure.
