@@ -28,7 +28,7 @@ Part C shows the simulated "Transitional State Ensemble". From the structures, w
 
 This "Transitional State Ensemble" is an ensemble of structures that are equally likely to fold or unfold. This ensemble exists because the simulation is performed at the "melting temperature", where the proteins will equally likely to fold or unfold. Part D further confirmed this. In Part D, 4 simulations are conducted on 101 structures from the Transitional State Ensemble, and Pfold is the frequency that the proteins do fold within the 4 simulations. We see that the red line closely resembles a binomial distribution centered at 0.5, confirming that each structure is equally likely to fold as it is to unfold.
 
-Page E shows 
+In Part E, A phi value of ~1 suggests that the interactions formed by a residue in the native state are also present in the TSE, whereas a value close to zero indicates that the native-state interactions are not present in the TSE. In this graph, we can see that the residues corresponding to the first hairpin have phi values close to 1, also indicating that they are almost formed in the TSE. 
 
 ### Figure 3
 
