@@ -24,6 +24,12 @@ Part A in figure 2 shows 2 different trials of observing how close to the native
 
 Part B shows the order in which the tip of hairpin 1, the entirety of hairpin 1, hairpin 2, and the whole protein fold and unfold. When folding, the order is tip of hairpin 1, the rest of hairpin 1, hairpin 2, and the rest of the protein. The protein unfolds in the same order, suggesting that the protein folds and unfolds along the same singular path.
 
+Part C shows the simulated "Transitional State Ensemble". From the structures, we can see that one pin (the blue parts) has already been formed in the Transitional State. 
+
+This "Transitional State Ensemble" is an ensemble of structures that are equally likely to fold or unfold. This ensemble exists because the simulation is performed at the "melting temperature", where the proteins will equally likely to fold or unfold. Part D further confirmed this. In Part D, 4 simulations are conducted on 101 structures from the Transitional State Ensemble, and Pfold is the frequency that the proteins do fold within the 4 simulations. We see that the red line closely resembles a binomial distribution centered at 0.5, confirming that each structure is equally likely to fold as it is to unfold.
+
+Page E shows 
+
 ### Figure 3
 
 ### Figure 4
