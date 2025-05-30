@@ -20,6 +20,9 @@ Fig 4B shows the process of choosing a representative protein for a specific typ
 One hypothesis for the vast distribution among the dots is that during the annealing process the proteins could have fallen into different energy wells. Another is that these differences are due to the fact that we are testing all of the proteins against just one of the homologous protein types - this could lead to a bias. 
 
 ### Figure 5
+These three figures (for three different proteins) are visual representations of the accuracy of the top-ranked prediction simulation discussed in this paper. The gray represents contacts between positions of the protein's crystallized structure, as seen via experimentation. The red represents the DI (direct information) constraints from statistical analysis, that are inputs of the simulation. The blue represents contacts as predicted by the simulation. We can see that the blue appears to be relatively accurate, as it overlaps much of the gray. It is also important to note that the simulation can make accurate contact predictions in locations where a DI constraint was not input. Additionally, the simulation can accurately predict no-contact positions where an incorrect DI constraint was input. 
+ 
+Figure 5 is different from figure 3. While both figures include DI constraints predicted from statistical analysis, as well as the experimental contacts of the crystalized proteins, the last piece of information is different. Figure 3 includes MI (mutual information) contacts, while figure 5 includes simulation predicted contacts. Finally, figure 3 does not include the protein Trypsin, which is included in figure 5.
 
 ### Figure 6
 
