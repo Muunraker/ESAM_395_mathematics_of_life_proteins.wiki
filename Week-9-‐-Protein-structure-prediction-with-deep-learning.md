@@ -18,12 +18,24 @@ Figure 2d compares the predicted global TM-score (pTM, x-axis) to the actual TM-
 
 ### Figure 3
 
-3a: What part of figure 1e is this representing? Why focus on this specific part? 
-3b: Why use a pair representation? How do we interpret this as a graph? 
-3c: How is this motivated by the triangle inequality on distances?
-3d: What does this module do? What are the three inputs? 
-3d: What is “invariant point attention”? 
-3e: Why do they use a “residue gas” representation? 
+Figure 3a zooms in on the Evoformer block and the structure module, which were introduced in Figure 1e. Evoformer is a key component of AlphaFold’s architecture, designed to process evolutionary and structural information to predict protein structures with high accuracy. In brief, the Evoformer works with two representations of proteins: the MSA representation and the pair representation. The MSA representation captures evolutionary relationships between residues using multiple sequence alignments (MSAs). The pair representation encodes spatial relationships between residues, treating them as edges in a graph. The Evoformer performs the following iterative update:
+
+1. MSA attention: exchanges information across sequences to capture evolutionary constraints
+2. Pair update: ensures consistency in spatial relationships using triangle multiplicative updates, inspired by the triangle inequality in geometry
+3. Outer product mean: links MSA and pair representations, allowing evolutionary signals to influence spatial reasoning
+
+Figure 3b explains how the pair representation is crucial for capturing residue-residue interactions within a protein. This representation can be interpreted as a graph, where residues are nodes and edges encode spatial or evolutionary relationships. Figure 3b specifically maps the pair representation to directed edges in a graph, demonstrating how AlphaFold reasons about spatial constraints during protein folding.
+
+Figure 3c describes the triangle multiplicative update. This update ensures that relationships between three residues remain consistent with spatial geometry. The triangle inequality dictates that the sum of two edge lengths must be greater than or equal to the third edge, providing a geometric constraint on the set of possible residue positions.
+
+Figure 3d shows the structure module, which converts learned representations into Cartesian 3D coordinates. It takes three inputs:
+1. Single representation (from the MSA encoding)
+2. Pair representation (residue-residue relationships)
+3. Backbone frames and residue positions (geometric inputs)
+
+Figure 3d also shows the invariant point attention mechanism. Invariant point attention, or IPA, enables the network to reason about 3D structures in a rotationally and translationally invariant way. Unlike traditional attention mechanisms that rely on sequence order, IPA incorporates spatial positioning by assigning query, key, and value points in 3D space.
+
+Figure 3e introduces the residue gas concept, in which each residue is treated as a free-floating rigid body instead of being constrained by backbone connectivity. This allows for local refinement without maintaining peptide bond constraints. After final processing, the model ensures realistic protein geometry.
 
 ### Figure 4
 
