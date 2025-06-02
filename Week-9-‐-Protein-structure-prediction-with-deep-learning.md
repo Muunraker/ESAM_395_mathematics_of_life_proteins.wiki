@@ -28,6 +28,10 @@ Figure 3a zooms in on the Evoformer block and the structure module, which were i
 *   MSA Transition: A feed-forward network is applied to each position to introduce non-linear transformations and enhance feature representations. Each C-dimensional feature vector at (n,i) is passed through a small neural network (usually a two-layer ReLU MLP). This lets the network mix and transform features — like creating higher-level abstractions from the raw attention outputs. This is done because after attention, the model has new context. The MLP gives it nonlinearity and flexibility to refine or compress that context.
 
 2. Pair update: ensures consistency in spatial relationships using triangle multiplicative updates, inspired by the triangle inequality in geometry
+
+* The pair representation is a 3D tensor of shape LxLxC where L is the length of the protein(number of residues). Each entry at (i,j) holds a feature vector of dimension C, which aims to encode the spatial and geometrical relatioship between residue i and residue j( how likely residue i is to be near residue j and how they are oriented relative to each other). 
+* Triangular Multiplicative update(triangle multiplication): The basic idea of this step is that if residue i is close to k
+
 3. Outer product mean: links MSA and pair representations, allowing evolutionary signals to influence spatial reasoning
 
 Figure 3b explains how the pair representation is crucial for capturing residue-residue interactions within a protein. This representation can be interpreted as a graph, where residues are nodes and edges encode spatial or evolutionary relationships. Figure 3b specifically maps the pair representation to directed edges in a graph, demonstrating how AlphaFold reasons about spatial constraints during protein folding.
