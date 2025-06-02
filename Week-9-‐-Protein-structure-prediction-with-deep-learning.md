@@ -22,7 +22,7 @@ Figure 3a zooms in on the Evoformer block and the structure module, which were i
 
 1. MSA attention: exchanges information across sequences to capture evolutionary constraints. Each Evoformer block updates this representation through:
 
-* Input MSA: Raw multiple sequence alignment data including the number od aligned sequences( rows symbolized with s), the number of residues(columns symbolized byb r) and the feature dimension(symbolized by c).
+* Input MSA: Raw multiple sequence alignment data including the number od aligned sequences (rows symbolized by s), the number of residues (columns symbolized by r) and the feature dimension (symbolized by c).
 
 * Self Attention: A way for a model to decide which parts of its input are most relevant to each other, and how much to "focus" on them when making predictions.
 
@@ -36,7 +36,7 @@ Figure 3a zooms in on the Evoformer block and the structure module, which were i
 
 2. Pair update: ensures consistency in spatial relationships using triangle multiplicative updates, inspired by the triangle inequality in geometry
 
-* The pair representation is a 3D tensor of shape LxLxC where L is the length of the protein(number of residues). Each entry at (i,j) holds a feature vector of dimension C, which aims to encode the spatial and geometrical relatioship between residue i and residue j( how likely residue i is to be near residue j and how they are oriented relative to each other). 
+* Input: The pair representation is a 3D tensor of shape rxrxc where r is the length of the protein (number of residues). Each entry at (i,j) holds a feature vector of dimension C, which aims to encode the spatial and geometrical relatioship between residue i and residue j( how likely residue i is to be near residue j and how they are oriented relative to each other). 
 
 * Triangular Multiplicative update(triangle multiplication): This operation is used to refine the pair representation at (i, j), which encodes the spatial relationship between residues i and j. The core idea is that if residue i is close to residue k, and residue k is close to residue j, then residues i and j might also be spatially related. To update the relationship (i, j), the network considers all possible third residues k that form triangles with i and j. There are two types of updates based on the direction of the path through k: Outgoing: i to k to j (i -> k -> j), where both edges are directed away from i. Incoming: i from k from j (i <- k <- j), where both edges are directed toward i.Using both types is important because residue relationships in proteins are not symmetric, and spatial geometry is directional — the influence of i on j is not necessarily the same as j on i.
 
