@@ -56,7 +56,7 @@ Figure 3d shows the structure module, which converts learned representations int
 2. Pair representation (residue-residue relationships)
 3. Backbone frames and residue positions (geometric inputs)
 
-Figure 3d also shows the invariant point attention mechanism. Invariant point attention, or IPA, enables the network to reason about 3D structures in a rotationally and translationally invariant way. Unlike traditional attention mechanisms that rely on sequence order, IPA incorporates spatial positioning by assigning query, key, and value points in 3D space.
+Figure 3d also shows the invariant point attention mechanism. Invariant point attention, or IPA, refines protein structures predicted by the model. It ensures that the attention mechanism remains invariant under global Euclidean transformations, meaning it doesn't change if the protein is rotated or translated in space. Instead of just attending to sequence-based features, IPA operates on frames representing protein residues in 3D space, and ensures that any learned representations are consistent regardless of its provided orientation.
 
 Figure 3e introduces the residue gas concept, in which each residue is treated as a free-floating rigid body instead of being constrained by backbone connectivity. This allows for local refinement without maintaining peptide bond constraints. After final processing, the model ensures realistic protein geometry.
 
