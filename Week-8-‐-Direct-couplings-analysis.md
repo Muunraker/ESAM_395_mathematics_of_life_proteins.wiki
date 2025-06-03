@@ -8,6 +8,8 @@
 ### Figure 1
 Fig 1 demonstrates inferring structure from a pair of coupled mutations. The left image shows several sequences in a multiple sequence alignment and indicates a pair of positions that are correlated. When the amino acid at one of these positions change, the amino acid at the other position also changes. If such a pair is identified, then one could infer that those two positions are close to each other in the folded state (right). The arrow going from left to right is larger because we can infer that a coupled pair are physically close, but we can not infer that a physically close pair is necessarily coupled.
 
+In the depiction on the left side of Figure 1, each row represents an individual protein sequence from an evolutionarily related family of proteins.  The columns align these sequences, so each column corresponds to a specific amino acid position within the protein family.  This alignment allows for the identification of positions that have co-evolved, as indicated by the correlated mutations.
+
 ### Figure 2
 
 ### Figure 3
