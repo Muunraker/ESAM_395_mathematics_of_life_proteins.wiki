@@ -13,6 +13,9 @@
 
 Part A shows how coupled several positions are with respect to position 76. The leftmost group contains positions that are both coupled and are physically close to 76 in the 3D shape, the middle group contains positions that are coupled with 76 but are not physically close, and the rightmost group contains positions that are not couple with 76. The y-axis is the measure of how coupled the two positions are as quantified by the papers formula for delta delta G_stat.
 
+Mutant cycle analysis is an experimental technique employed in this study to quantify the energetic interaction between two mutations at different sites in the protein.  The researchers measure the binding energy effect of a mutation at one position (e.g., position 76) in the original protein, and then measure it again in a protein that already has a second mutation at a different site.  The difference between these energy effects (ΔΔG^mut) reveals whether the two sites are thermodynamically coupled. 
+
+Figure 3B displays these experimental ΔΔG^mut values, categorized similarly to Figure 3A, showing the measured energetic coupling of various sites with position 76.  The inset in Figure 3B is an example of a binding isotherm for the wild-type PDZ domain binding to a TMR-labeled peptide.  This graph plots the fraction of protein bound to the ligand against the ligand concentration, determined here by fluorescence resonance energy transfer (FRET) efficiency, and is used to calculate the binding energies crucial for the mutant cycle analysis.
 
 Part C brings this paper together. $\delta$ $\delta$ Gstat represent the degree of coupling and $\delta$ $\delta$ G mut represents the stickyness of the protein. This plot reveals that Rama's framwork to conduct this analysis statistically aligns with the wet lab framework. THis is significant as the statistical approach is much less expensive and time consuming but yields the same results. 
 
