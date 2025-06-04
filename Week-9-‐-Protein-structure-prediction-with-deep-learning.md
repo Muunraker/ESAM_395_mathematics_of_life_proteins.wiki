@@ -6,6 +6,11 @@
 ## Figures:
 
 ### Figure 1
+Figure 1a shows the performance of the top 15 protein structure prediction models in the CASP15 competition, showing that AlphaFold is far and away more accurate than the other competitors at nearly under 1 angstrom while the next best competitor is almost 3 angstroms in terms of the median of the carbon-backbone-based C$alpha$ root-mean-square-distances found for the proteins in the dataset. 
+
+In figures b-d, AlphaFold shows highly accurate predictions for both the carbon backbone and sidechain positions, even performing well at predicting the folding of large proteins with many structural elements.  
+
+In figure e, the structure of the machine learning algorithm used is outlined, where a preprocessing stage for a sequence encodes evolutionary information into the MSA and pair correlations into the pair representation. The data first goes through Evoformer blocks that use attention to identify important features while a subsequent structure module uses the intermediate representation to predict a structure. Information at each stage is also mixed/recycled back in at subsequent stages to refresh to provide information from previous cycles to later ones before the structure is predicted.
 
 ### Figure 2
 Figure 2a shows a histogram of backbone prediction errors across 3,144 new PDB proteins that weren’t seen during training. The x-axis is the Cα RMSD for the best-aligned 95% of residues, and the y-axis is the fraction of proteins in each bin. Most proteins fall in the 1–2 Å range, meaning AlphaFold is consistently achieving near-atomic accuracy on unseen proteins.
