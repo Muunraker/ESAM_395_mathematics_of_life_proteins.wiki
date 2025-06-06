@@ -6,6 +6,10 @@
 ## Figures:
 
 ### Figure 1
+Figure A is the overall distribution of all 20 types of amino acids across all proteins in PDB. 
+Figure B and C are the distributions of the 20 types of amino acids at position 76 and 99 across PDZ family. 
+Figure D shows "how different" the distribution of amino acids at each position in the PDZ family is from the overall distribution across the entire PDB database.
+Figure E and F express one of the main themes of this paper. They show that the positions where the distribution of amino acids is very different from the overall distribution (these positions are colored in red) across the entire PDB are very likely to be the "functional site" of the protein
 
 ### Figure 2
 
