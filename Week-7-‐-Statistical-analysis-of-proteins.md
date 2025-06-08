@@ -13,6 +13,11 @@ The approach outlined in this paper shows that simple statistical analysis can p
 
 ### Figure 1
 
+### Figure 2
+Figure 2 shows how a perturbation of the natural distribution of amino acids at given positions of a protein structure can modify the distribution of amino acids at other positions.
+Figure 2a compares the standard distributions of amino acids for positions 63 and 34 in the PDZ domain family. In the graphs, black bars represent the standard distributions at those locations, while the gray bars represent the distribution after the perturbation takes effect. In the top right, a measure of $\Delta$ $\Delta$ G stat is shown. This value represents a theoretical "energy" difference between the distributions based on the units of energy levels in the Boltzmann distribution. These locations were specifically chosen to showcase a position with very restricted choice in amino acids and one with high variation, while still being closely coupled to position 76.
+Figure 2b shows this $\Delta$ $\Delta$ G stat for each of the positions in the chain given the same perturbation. The perturbation in this case is selecting only the strands that have histidine at location 76. This "deviance" from the standard PDZ domain family is measured to be 6.45 in the $\Delta$ $\Delta$ G stat measurement system.
+Figures 2c through 2f show a 3D representation of the PDZ domain structure where the color from blue to red shows the measure of $\Delta$ $\Delta$ G stat at that given location. These figures show which sites might be considered "active sites", as position 76 is the binding site for these proteins. This means that when perturbed, the biggest changes would be found in the sites that are coupled to the binding site. This then implies that they too are important to function.
 
 ### Figure 4
 The part A figures depicts how two ranking methods compare against the rmsd error of predicted vs. x-ray crystallography recovered data. 
