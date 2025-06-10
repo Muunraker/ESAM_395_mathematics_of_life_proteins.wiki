@@ -12,6 +12,9 @@ The approach outlined in this paper shows that simple statistical analysis can p
 ## Figures:
 
 ### Figure 1
+Figure 1a through 1c all show a comparison of amino acid distribution between the eukaryotic proteins from the Swiss-Prot database and members of the PDZ family. Since the Swiss-Prot database provides a mean distribution, the black bars are the same in all three figures. Figure 1a captures the overall amino-acid distribution of the PDZ family. Figure 1b and 1c show the frequencies of the amino acids at a moderately conserved position (pos 76) and a weakly conserved position (pos 99). Figure 1b illustrates a prominent distribution of Histidine, which contrasts the distribution in Figure 1c that is more similar to the overall distribution. 
+
+Figure 1d provides an overview of the  $\Delta$ G^stat at each different position.
 
 ### Figure 2
 Figure 2 shows how a perturbation of the natural distribution of amino acids at given positions of a protein structure can modify the distribution of amino acids at other positions.
