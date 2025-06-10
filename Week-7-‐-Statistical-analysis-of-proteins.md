@@ -16,6 +16,8 @@ Figure 1a through 1c all show a comparison of amino acid distribution between th
 
 Figure 1d provides an overview of the  $\Delta$ G^stat at each different position.
 
+Figure 1e and 1f show a colored mapping of $\Delta$ G^stat at each different position on the tertiary structure.
+
 ### Figure 2
 Figure 2 shows how a perturbation of the natural distribution of amino acids at given positions of a protein structure can modify the distribution of amino acids at other positions.
 Figure 2a compares the standard distributions of amino acids for positions 63 and 34 in the PDZ domain family. In the graphs, black bars represent the standard distributions at those locations, while the gray bars represent the distribution after the perturbation takes effect. In the top right, a measure of $\Delta$ $\Delta$ G stat is shown. This value represents a theoretical "energy" difference between the distributions based on the units of energy levels in the Boltzmann distribution. These locations were specifically chosen to showcase a position with very restricted choice in amino acids and one with high variation, while still being closely coupled to position 76.
