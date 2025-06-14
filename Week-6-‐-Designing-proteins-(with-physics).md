@@ -6,10 +6,15 @@
 ## Figures:
 
 ### Figure 1
-Figure A is the overall distribution of all 20 types of amino acids across all proteins in PDB. 
-Figure B and C are the distributions of the 20 types of amino acids at position 76 and 99 across PDZ family. 
-Figure D shows "how different" the distribution of amino acids at each position in the PDZ family is from the overall distribution across the entire PDB database.
-Figure E and F express one of the main themes of this paper. They show that the positions where the distribution of amino acids is very different from the overall distribution (these positions are colored in red) across the entire PDB are very likely to be the "functional site" of the protein
+Figure A is the overall distribution of all 20 types of amino acids across all proteins in PDB. It compares the general Swiss-Prot protein database (in black bars) and the PDZ proteins (gray bars). The distributions look to be pretty similar. This is analogous to both databases using the same letters and roughly the same amount of times 
+
+Figure B and C are the distributions of the 20 types of amino acids at position 76 and 99 across PDZ family. In figure B, we see a huge difference in the amino acid represented by H. This is further exacerbated when it is noticed that the scale has larger increments. This basically means that in the PDZ database, at position 76, H is way more likely to be found than in the other database. This is like always finding a specific letter in the third letter of a word. We don't see this same trend (or at least not to the same amount) in figure C which represents position 99.
+
+Figure D shows "how different" the distribution of amino acids at each position in the PDZ family is from the overall distribution across the entire PDB database. This may show the areas of most activity and maybe ties to the functional part of the protein. This is important because it shows which part of the protein is the most important. 
+
+Figure E and F express one of the main themes of this paper. They show that the positions where the distribution of amino acids is very different from the overall distribution (these positions are colored in red) across the entire PDB are very likely to be the "functional site" of the protein. This could correlate with position 76. It is important to note this is not necessarily the middle of the protein and there isn't a clear pattern. There can also be multiple functional sites not close to each other. This further complicates the protein problem but is important to understand.
+
+
 
 ### Figure 2
 Figure 2 shows how a perturbation of the natural distribution of amino acids at given positions of a protein structure can modify the distribution of amino acids at other positions.
