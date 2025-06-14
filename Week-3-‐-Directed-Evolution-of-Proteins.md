@@ -37,6 +37,7 @@ On the right side, we take a "family" of these genes with the single point mutat
 "Sexual" reproduction speeds up the search for beneficial combinations of mutations. If two different beneficial mutations A and B are found in separate sequences, the two sequences can be recombined to produce a sequence that contains both mutations. This provides an advantage over asexual reproduction, where a sequence with mutation A would have to independently acquire mutation B. 
 
 ### Figure 4
+Figure 4 shows how mutations are accumulated and eliminated over two rounds of DNA shuffling and screening. The beneficial mutations from the parent sequences were already fixed and then in the next generation, new beneficial mutations were shown. In some cases, beneficial mutations from the parents were not the best in the recombined sequence. This shows that the beneficial mutations don't just continue and compile upon one another. 
 
 Analyzing Figure 4 resulted in more hypothesis about the correct meaning rather than concrete answers. The figure itself details two cycles of DNA shuffling and screening that resulted in the addition of beneficial mutations and the deletion of deleterious ones. 
 
